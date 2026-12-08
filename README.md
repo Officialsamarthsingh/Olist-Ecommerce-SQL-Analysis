@@ -19,24 +19,48 @@ The analysis aims to investigate the following areas:
 
 ## Dataset Information
 
-The project uses the Olist Brazilian E-Commerce Public Dataset, which contains information about orders, customers, products, sellers, payments, reviews, and geographical locations.
+### Dataset Source
 
-The database consists of nine tables:
+This project uses the **Brazilian E-Commerce Public Dataset by Olist**, publicly available on Kaggle.
 
-| Table | Description |
+The dataset contains approximately 100,000 orders placed between 2016 and 2018 through multiple Brazilian marketplaces. It provides transactional and operational information related to customers, orders, products, sellers, payments, reviews, and geographical locations.
+
+### Dataset Files
+
+The original dataset consists of nine CSV files:
+
+| Dataset File | Description |
 |---|---|
-| customers | Customer information and location details |
-| orders | Order status and purchase/delivery timestamps |
-| order_items | Products included in each order |
-| order_payment | Payment information for orders |
-| order_reviews | Customer reviews and ratings |
-| products | Product details and categories |
-| sellers | Seller information and location details |
-| category_translation | Product category names and English translations |
-| geoloation | Geographical coordinates associated with ZIP prefixes |
+| `olist_customers_dataset.csv` | Customer identifiers and location information |
+| `olist_orders_dataset.csv` | Order status and purchase, delivery, and estimated delivery timestamps |
+| `olist_order_items_dataset.csv` | Products purchased, seller IDs, prices, and freight values |
+| `olist_order_payments_dataset.csv` | Payment methods, payment values, and installments |
+| `olist_order_reviews_dataset.csv` | Customer review scores and comments |
+| `olist_products_dataset.csv` | Product details, categories, dimensions, and weight |
+| `olist_sellers_dataset.csv` | Seller identifiers and location information |
+| `olist_geolocation_dataset.csv` | Brazilian ZIP code prefixes and geographical coordinates |
+| `product_category_name_translation.csv` | Portuguese-to-English product category translations |
 
-The original datasets were cleaned and prepared before being loaded into PostgreSQL.
+### Data Preparation
 
+The original CSV files were processed using Python and Pandas before being imported into PostgreSQL.
+
+The preparation process included:
+- Inspecting missing values and duplicate records.
+- Removing exact duplicate records.
+- Preserving missing values where appropriate.
+- Preparing the cleaned datasets for relational database analysis.
+
+### Dataset Availability
+
+The original dataset is not included in this repository. It can be downloaded from the original Kaggle source.
+
+**Dataset:** Brazilian E-Commerce Public Dataset by Olist  
+**Provider:** Olist  
+**Platform:** Kaggle  
+**License:** CC BY-NC-SA 4.0
+
+Please refer to the original dataset page for the complete license and attribution requirements.
 ## Tools & Technologies
 
 - **Python:** Data cleaning and preparation.
@@ -130,16 +154,6 @@ Olist-Ecommerce-SQL-Analysis/
 │    └── 04-Applying-Constraints.sql
 |    └── 05-olist_business_analysis_queries.sql
 │
-├── datasets
-|    └── olist_customers_dataset.csv
-|    └── olist_geolocation_dataset.csv   
-|    └── olist_order_items_dataset.csv
-|    └── olist_order_payment_dataset.csv
-|    └── olist_order_reviews_dataset.csv
-|    └── olist_orders_dataset.csv
-|    └── olist_products_dataset.csv
-|    └── olist_sellers_dataset.csv
-|    └── product_category_name_translation.csv
 |
 ├── documentations/
 │   └── olist_erd.png
