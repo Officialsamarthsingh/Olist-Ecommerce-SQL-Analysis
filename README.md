@@ -1,4 +1,4 @@
-# Olist E-commerce Business Analysis Using SQL & PostgreSQL
+# Olist E-commerce Business Analysis Using SQL
 
 ## Project Overview
 
