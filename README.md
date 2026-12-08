@@ -106,7 +106,7 @@ The geographical table was kept separate because its ZIP prefix values were not 
 
 The following ERD represents the PostgreSQL database structure and relationships between the tables.
 
-![Olist Entity Relationship Diagram](documentation/olist_erd.png)
+![Olist Entity Relationship Diagram](documentations/olist_erd.png)
 
 ## SQL Analysis — 35 Business Questions
 
