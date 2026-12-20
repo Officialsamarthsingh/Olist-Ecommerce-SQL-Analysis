@@ -2,9 +2,11 @@
 
 ## Project Overview
 
-This project focuses on analyzing the Olist Brazilian E-Commerce Public Dataset using PostgreSQL. The objective is to explore e-commerce transactional data and answer business-oriented questions related to sales performance, customer purchasing behaviour, product categories, seller performance, payment patterns, and delivery operations.
+This project focuses on analyzing the Olist Brazilian E-Commerce Public Dataset to evaluate business performance across sales, customer behaviour, product categories, seller performance, payment patterns, and delivery operations.
 
-The project involves data cleaning and preparation using Python, relational database design in PostgreSQL, and SQL-based business analysis.
+The project follows a data analytics workflow involving data cleaning and preparation using Python, relational database design and business analysis using PostgreSQL, and interactive data visualization using Power BI.
+
+A total of 35 business-oriented SQL questions were explored, followed by the development of a four-page interactive dashboard to present key performance indicators and business insights.
 
 ## Business Objectives
 
@@ -67,9 +69,10 @@ Please refer to the original dataset page for the complete license and attributi
 - **Pandas:** Data manipulation and duplicate handling.
 - **PostgreSQL:** Relational database management and SQL analysis.
 - **pgAdmin:** Database management and ERD generation.
-- **SQL:** Business analysis and data exploration.
+- **SQL:** Business analysis, aggregations, joins, CTEs, and window functions.
+- **Power BI:** Interactive dashboard development, data visualization, and KPI reporting.
 - **GitHub:** Project documentation and version control.
-
+  
 ## Data Cleaning & Preparation
 
 Data preparation was performed using Python and Pandas before importing the datasets into PostgreSQL.
@@ -139,13 +142,104 @@ All SQL queries are available in:
 
 `sql/olist_business_analysis_queries.sql`
 
+## Power BI Dashboard
+
+To complement the SQL analysis, an interactive four-page Power BI dashboard was developed to present business performance through KPIs, charts, and interactive filters.
+
+### Dashboard Pages
+
+**1. Executive Overview**
+- Overall product sales and order performance.
+- Unique customers and repeat customer rate.
+- Monthly product sales trends.
+- Sales distribution across customer states.
+- Product category performance and order status distribution.
+
+**2. Sales & Product Performance**
+- Total product sales and products sold.
+- Average product price and customer review score.
+- Monthly sales trends and month-over-month growth.
+- Top-selling products and product categories.
+- Product category performance based on customer reviews.
+
+**3. Customer & Geographic Analysis**
+- Unique customers and repeat customer rate.
+- Average orders per customer.
+- Customer purchase frequency distribution.
+- Monthly repeat customer trends.
+- Geographic distribution of customers across Brazilian states.
+
+**4. Seller, Payment & Delivery Operations**
+- Seller performance classification.
+- Top-performing sellers by product sales.
+- On-time and late delivery rates.
+- Delivery performance across customer states.
+- Payment method distribution.
+
+### Dashboard Screenshots
+
+The following screenshots provide an overview of the four dashboard pages.
+
+#### Executive Overview
+![Executive Overview](dashboard/01-executive_overview.png)
+
+#### Sales & Product Performance
+![Sales and Product Performance](dashboard/02-sales_product_performance.png)
+
+#### Customer & Geographic Analysis
+![Customer and Geographic Analysis](dashboard/03-customer_geographic_analysis.png)
+
+#### Seller, Payment & Delivery Operations
+![Seller, Payment and Delivery Operations](dashboard/04-seller_payment_delivery.png)
+
+
+## Key Business Insights
+
+### 1. Sales Performance
+- The platform recorded approximately $14 million in product sales across 99K orders.
+- São Paulo was the leading customer state by product sales, contributing approximately $5.2 million.
+- August recorded the highest monthly product sales in the displayed trend, at approximately $1.68 million.
+
+### 2. Product Performance
+- Health & Beauty and Watches & Gifts were the leading product categories by sales, generating approximately $1.26 million and $1.21 million, respectively.
+- The average customer review score was 4.09, indicating generally positive customer feedback.
+- Product sales varied considerably across months, highlighting fluctuations in sales performance.
+
+### 3. Customer Behaviour
+- The platform had approximately 96K unique customers.
+- The repeat customer rate was 3.12%, with approximately 3K customers making repeat purchases.
+- The average number of orders per customer was 1.03, indicating that most customers placed only one order.
+
+### 4. Seller Performance
+- The analysis covered approximately 3.1K sellers.
+- Based on the seller performance classification, 774 sellers were categorized as high performers, while 774 were categorized as low performers.
+- The highest-performing seller generated approximately $229K in product sales.
+
+### 5. Delivery & Payment Operations
+- The overall on-time delivery rate was 91.89%, while 8.11% of delivered orders were classified as late.
+- Rio de Janeiro recorded the highest late-delivery rate among the states displayed, at 13.47%.
+- Credit cards represented approximately 75.24% of payment records, making them the most commonly used payment method.
+
+
 ## Project Structure
 
 ```text
 Olist-Ecommerce-SQL-Analysis/
 │
-├── README.md
+├── dashboard/
+|    └── 01-executive_overview.png
+|    └── 02-sales_product_performance.png
+|    └── 03-customer_geographic_analysis.png
+|    └── 04-seller_payment_delivery.png
+│    └── Olist_Ecommmerce_Dasboard.pbix
 │
+├── documentations/
+│   └── olist_erd.png
+|   └── table_details.file
+|
+├── notebook/
+|    └── E-Commerce-Data-Cleaning.ipynb
+|
 ├── sql_queries/
 |    └── 01-Insepecting-the-Database.sql
 |    └── 02-Doing validation on tables.sql
@@ -153,14 +247,12 @@ Olist-Ecommerce-SQL-Analysis/
 |    └── 03-Rechecking-problems-in-order_reviews-table.sql
 │    └── 04-Applying-Constraints.sql
 |    └── 05-olist_business_analysis_queries.sql
-│
 |
-├── documentations/
-│   └── olist_erd.png
-|   └── table_details.file
-│
-└── notebook/
-    └── E-Commerce-Data-Cleaning.ipynb
+├── LICENSE
+└── README.md
+
+
+
 ```
 
 ## Key Learnings
