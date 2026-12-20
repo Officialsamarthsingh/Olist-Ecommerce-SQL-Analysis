@@ -176,6 +176,12 @@ To complement the SQL analysis, an interactive four-page Power BI dashboard was 
 - Delivery performance across customer states.
 - Payment method distribution.
 
+### Interactive Dashboard
+
+The Power BI dashboard (.pbix) file is available here:
+
+[Download Olist E-commerce Dashboard](YOUR_GOOGLE_DRIVE_LINK)
+
 ### Dashboard Screenshots
 
 The following screenshots provide an overview of the four dashboard pages.
@@ -231,7 +237,6 @@ Olist-Ecommerce-SQL-Analysis/
 |    └── 02-sales_product_performance.png
 |    └── 03-customer_geographic_analysis.png
 |    └── 04-seller_payment_delivery.png
-│    └── Olist_Ecommmerce_Dasboard.pbix
 │
 ├── documentations/
 │   └── olist_erd.png
