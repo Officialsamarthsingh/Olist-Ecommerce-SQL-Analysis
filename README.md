@@ -268,7 +268,9 @@ Through this project, I practised:
 
 ## Project Scope
 
-This project focuses on database preparation, SQL querying, and business analysis. It does not include a deployed application or an interactive dashboard.
+This project covers data preparation, relational database design, SQL-based business analysis, and interactive dashboard development.
+
+Python and Pandas were used for data cleaning and preparation, PostgreSQL was used for database management and analytical queries, and Power BI was used to visualize business metrics and present findings through an interactive dashboard.
 
 ## Author
 
