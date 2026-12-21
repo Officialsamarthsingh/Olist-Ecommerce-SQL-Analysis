@@ -180,7 +180,7 @@ To complement the SQL analysis, an interactive four-page Power BI dashboard was 
 
 The Power BI dashboard (.pbix) file is available here:
 
-[Download Olist E-commerce Dashboard]((https://drive.google.com/file/d/1XPXbuXmTxxIOF-H0OusTPbH2OF62fXxn/view?usp=sharing))
+[Download Olist E-commerce Dashboard](https://drive.google.com/file/d/1XPXbuXmTxxIOF-H0OusTPbH2OF62fXxn/view?usp=sharing)
 
 ### Dashboard Screenshots
 
